@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="index, follow">
+    <title>Mobispins Games</title>
+    <link rel="icon" href="images/favicon.png">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Header start here -->
+    <header>
+        <div class="container">
+            <div class="inner-header">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="header-content">
+                            <div class="logo">
+                                <a href="./"><img src="images/logo.png" alt="logo"></a>
+                            </div>
+                            <div class="menu-list" id="mySidenavs">
+                                <span class="menu-close" onclick="closeNav()">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </span>
+                                <ul>
+                                    <li><a href="./" class="active">Home</a></li>
+                                    <li><a href="games">Games</a></li>
+                                    <li><a href="about-us">About us </a></li>
+                                    <li><a href="contact-us">Contact us</a></li>
+                                </ul>
+                            </div>
+                            <div class="menu-icon">
+                                <span onclick="openNav()">
+                                    <i class="fa-solid fa-bars"></i>
+                                </span>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="menu-overlay" id="menuOverlay" onclick="closeNav()"></div>
+    </header>
+    <!-- header end here -->
+
+    <!-- Banner section -->
+    <section class="hero-bnr">
+        <div class="container">
+            <div class="bnr-inr">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="bnr-content">
+                            <h1>Mobispins.games – <span id="typing-text">Your Social Casino Hit</span><span class="typing-cursor">|</span></h1>
+                            <p>Step into the world of Mobispins, where the reels never sleep and the jackpots hit harder
+                                than ever. Packed with thrilling slot machines, classic table games, and nonstop action,
+                                Mobispins is the new boss of social casinos.</p>
+                            <div class="bnr-btn">
+                                <button class=" m-2" data-bs-toggle="modal" data-bs-target="#loginModal">Login</button>
+                                <button class=" m-2" data-bs-toggle="modal" data-bs-target="#registerModal">Sign up
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="bnr-img">
+                            <img src="images/bnr-img.png" alt="bnr">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Spin With the Mobispins -->
+    <div class="spin-with-the">
+        <div class="container">
+            <div class="section__heading">
+                <h2>Spin With the Mobispins</h2>
+                <ul>
+                    <li>Massive collection of slots & reels</li>
+                    <li>Blackjack, roulette, and poker showdowns</li>
+                    <li>Nonstop action with daily chip bonuses</li>
+                    <li>Play for free – no real money, all fun</li>
+                </ul>
+            </div>
+            <div class="games-outer">
+                <div class="row">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="games-outer-box">
+                            <a href="boat-bonanaza-down-under">
+                                <div class="games-img">
+                                    <img src="images/boat-bonanza-down-under.jpg" alt="boat-bonanza-down-under">
+                                </div>
+
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="games-outer-box">
+                            <a href="mega-don-feeding-frenzy">
+                                <div class="games-img">
+                                    <img src="images/mega-do.jpg" alt="mega-do">
+                                </div>
+
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="games-outer-box">
+                            <a href="boat-bonanza">
+                                <div class="games-img">
+                                    <img src="images/boat-bonanza.jpg" alt="boat-bonanza">
+                                </div>
+
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="games-outer-box">
+                            <a href="octopuc-treasure">
+                                <div class="games-img">
+                                    <img src="images/octopus-treasure.jpg" alt="octopus-treasure">
+                                </div>
+
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="games-outer-box">
+                            <a href="mega-don">
+                                <div class="games-img">
+                                    <img src="images/mega-don.jpg" alt="mega-don">
+                                </div>
+
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="games-outer-box">
+                            <a href="piranha-pays">
+                                <div class="games-img">
+                                    <img src="images/piranha-pays.jpg" alt="piranha-pays">
+                                </div>
+
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Spin With the Mobispins -->
+    <!-- Earn Your Stripes Section -->
+    <section class="earn-stripes ">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- Left Content -->
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2 class="section-title mb-3">🏆 Earn Your Stripes</h2>
+                    <p class="section-desc">
+                        Mobispins isn’t just a game – it’s a family. Rise through the ranks, climb the leaderboards,
+                        and prove you’ve got what it takes to be a high roller.
+                    </p>
+
+                    <ul class="list-unstyled mt-4">
+                        <li class="d-flex align-items-start mb-3">
+                            <span><strong>Daily Challenges</strong> to keep you sharp</span>
+                        </li>
+                        <li class="d-flex align-items-start mb-3">
+
+                            <span><strong>Tournaments & Events</strong> with big chip rewards</span>
+                        </li>
+                        <li class="d-flex align-items-start mb-3">
+
+                            <span><strong>VIP Perks</strong> for loyal players</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Right Image / Graphic -->
+                <div class="col-lg-6 text-center">
+                    <img src="images/earn.jpg" alt="Earn Your Stripes" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- bonuses -->
+    <section class="bonuses ">
+        <div class="container">
+            <div class="bigger-text">
+                <h2>🎁 Big Bonuses. Bigger Wins.</h2>
+            </div>
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-md-4">
+                    <div class="bonus-card">
+                        <div class="icon-box"><i class="bi bi-gift-fill"></i></div>
+                        <h5>Welcome Bonus</h5>
+                        <p>Load up on free chips when you join</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-md-4">
+                    <div class="bonus-card">
+                        <div class="icon-box"><i class="bi bi-arrow-repeat"></i></div>
+                        <h5>Daily Spin</h5>
+                        <p>Free rewards every 24 hours</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-md-4">
+                    <div class="bonus-card">
+                        <div class="icon-box"><i class="bi bi-stars"></i></div>
+                        <h5>Special Events</h5>
+                        <p>Limited-time jackpots and themed slots</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- play-anywhere -->
+    <section class="play-anywhere">
+        <div class="container">
+            <div class="">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="play-anywhere-content">
+                            <h2>📱 Play Anywhere. Anytime.</h2>
+                            <p>
+                                Whether you’re on your phone, tablet, or desktop – Mobispins keeps the action rolling.
+                                Easy to play, easy to win, and always just a tap away.
+                            </p>
+                        </div>
+
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="play-any-img">
+                            <img src="images/anytime.png" alt="" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- play-anywhere -->
+
+
+    <!-- secure -->
+    <section class="secure">
+        <div class="container">
+            <div class="secure-text">
+                <h2>🔒 Safe. Social. Secure.</h2>
+                <p>
+                    Mobispins is a social casino – no real money, no risks.
+                    Just pure entertainment, safe play, and endless fun with friends.
+                </p>
+            </div>
+        </div>
+    </section>
+    <!-- secure -->
+
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>🚀 Join Mobispins Today </h2>
+                <p>The reels are ready, the bonuses are waiting, and your seat at the table is open.
+                </p>
+                <a href="games">Play Now</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Logo + Description -->
+                <div class="col-12 12">
+                    <div class="footer-content">
+
+                        <a href="./">
+                            <img src="images/logo.png" alt="logo" class="img-fluid mb-3">
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Links -->
+                <div class="col-12">
+                    <div class="footer-widget">
+
+                        <ul class="list-unstyled">
+                            <li><a href="./">Home</a></li>
+                            <li><a href="games">Games</a></li>
+                            <li><a href="about-us">About us </a></li>
+                            <li><a href="contact-us">Contact us</a></li>
+                            <li><a href="privacy-policy">Privacy Policy</a></li>
+                            <li><a href="terms-&-conditions">Terms & Conditions</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Social + App Store -->
+                <div class="col-12">
+                    <div class="footer-widget social">
+
+                        <div class="d-flex gap-2 mb-3">
+                            <a href="#" class="btn btn-outline-light btn-sm rounded-circle"><i
+                                    class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                                <i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#" class="btn btn-outline-light btn-sm rounded-circle"><i
+                                    class="fab fa-instagram"></i></a>
+                            <a href="#" class="btn btn-outline-light btn-sm rounded-circle"><i
+                                    class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="gaware-text">
+                <div class="gaware">
+                    <img src="images/gaware.png" alt="">
+                    <p>No money can be played </p>
+                </div>
+            </div>
+
+        </div>
+        <div class="bottom-line">
+            <div class="container">
+                <div class="bottom-ft">
+                    <div class="text-center">
+                        <p> © 2025 All Rights Reserved <a href="./">Mobispins.games</a></p>
+                    </div>
+                    <div class="footer_SSl">
+                        <a href="#" class="footer_SSlLink"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- footer -->
+
+
+    <!-- Login Modal -->
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered"> <!-- Centered -->
+            <div class="modal-content">
+
+                <div class="popup-logo">
+                    <img src="images/popup-logo.png" alt="logo">
+                </div>
+
+
+                <div class="modal-header">
+                    <h5 class="modal-title" id="loginModalLabel">Login</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="loginForm" novalidate>
+                        <div class="mb-3">
+                            <label for="loginEmail" class="form-label">Email address <span class="text-danger">*</span></label>
+                            <input type="email" class="form-control" id="loginEmail" name="email" placeholder="Enter email" required>
+                            <div class="invalid-feedback">
+                                Please enter a valid email address.
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="loginPassword" class="form-label">Password <span class="text-danger">*</span></label>
+                            <input type="password" class="form-control" id="loginPassword" name="password" placeholder="Password" required minlength="6">
+                            <div class="invalid-feedback">
+                                Password must be at least 6 characters long.
+                            </div>
+                        </div>
+                        <button type="submit" class="w-100 btn-cst">Login</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered"> <!-- Centered -->
+            <div class="modal-content">
+                 <div class="popup-logo">
+                    <img src="images/popup-logo.png" alt="logo">
+                </div>
+                <div class="modal-header">
+                    <h5 class="modal-title" id="registerModalLabel">Register</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="registerForm" novalidate>
+                        <div class="mb-3">
+                            <label for="regName" class="form-label">Full Name <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" id="regName" name="fullName" placeholder="Enter full name" required minlength="2">
+                            <div class="invalid-feedback">
+                                Please enter your full name (at least 2 characters).
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="regEmail" class="form-label">Email address <span class="text-danger">*</span></label>
+                            <input type="email" class="form-control" id="regEmail" name="email" placeholder="Enter email" required>
+                            <div class="invalid-feedback">
+                                Please enter a valid email address.
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="regPassword" class="form-label">Password <span class="text-danger">*</span></label>
+                            <input type="password" class="form-control" id="regPassword" name="password" placeholder="Password" required minlength="8">
+                            <div class="invalid-feedback">
+                                Password must be at least 8 characters long.
+                            </div>
+                        </div>
+                        <button type="submit" class="w-100 btn-cst">Sign Up</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/custom.js"></script>
+</body>
+
+</html>
